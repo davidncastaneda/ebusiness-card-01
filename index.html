@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Castaneda | Professional Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 380px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    
+    .avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 600;
+      color: white;
+    }
+    
+    .name {
+      font-size: 26px;
+      font-weight: 700;
+      color: #2d3748;
+      margin-bottom: 5px;
+    }
+    
+    .title {
+      font-size: 16px;
+      color: #718096;
+      margin-bottom: 25px;
+      font-weight: 500;
+    }
+    
+    .info-section {
+      display: flex;
+      justify-content: space-between;
+      margin: 25px 0;
+      padding: 20px;
+      background: #f8fafc;
+      border-radius: 12px;
+    }
+    
+    .info-item {
+      text-align: center;
+      flex: 1;
+    }
+    
+    .info-label {
+      font-size: 11px;
+      color: #a0aec0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    
+    .info-value {
+      font-size: 14px;
+      color: #4a5568;
+      font-weight: 600;
+    }
+    
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 25px;
+    }
+    
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: all 0.2s ease;
+    }
+    
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+    
+    .btn-save {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+    
+    .btn-save:hover {
+      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+    }
+    
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+    }
+    
+    .btn-whatsapp:hover {
+      background: #1ebc57;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+    }
+    
+    .btn-linkedin {
+      background: #0A66C2;
+      color: white;
+    }
+    
+    .btn-linkedin:hover {
+      background: #004182;
+      box-shadow: 0 8px 25px rgba(10, 102, 194, 0.3);
+    }
+    
+    .footer {
+      margin-top: 25px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+      color: #a0aec0;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    
+    @media (max-width: 480px) {
+      .card {
+        padding: 30px 20px;
+        margin: 10px;
+      }
+      
+      .info-section {
+        flex-direction: column;
+        gap: 15px;
+      }
+      
+      .name {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">DC</div>
+    
+    <h1 class="name">David Castaneda</h1>
+    <p class="title">Junior Project Manager</p>
+    
+    <div class="info-section">
+      <div class="info-item">
+        <div class="info-label">Location</div>
+        <div class="info-value">Dubai, UAE</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Industry</div>
+        <div class="info-value">Project Mgmt</div>
+      </div>
+    </div>
+    
+    <div class="buttons">
+      <a class="btn btn-save" href="https://drive.google.com/uc?export=download&id=1rqBVFAiIBc87U2kZ8ernOQlWlw4Rm0D4" download>
+        📱 Save Contact
+      </a>
+      
+      <a class="btn btn-whatsapp" href="https://wa.me/971508920108?text=Hi%20David,%20nice%20meeting%20you!" target="_blank">
+        💬 WhatsApp
+      </a>
+      
+      <a class="btn btn-linkedin" href="https://www.linkedin.com/in/david-allen-castaneda" target="_blank">
+        💼 LinkedIn
+      </a>
+    </div>
+    
+    <div class="footer">
+      📡 Powered by NFC Cards
+    </div>
+  </div>
+</body>
+</html>
